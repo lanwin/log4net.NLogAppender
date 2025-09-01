@@ -7,19 +7,19 @@
     <projectUrl>https://github.com/lanwin/log4net.NLogAppender</projectUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <summary>An NLog appender for log4net.</summary>
-    <description>		
-      Its a bridge between NLog and log4net. It hands all log4net logging events over to NLog. 
-	  So you could use any lib which uses log4net without even using log4net yourself. 
-	  
-	  Simply call the following line and you are done:
-	  
-	  NLogAppender.Initialize();
+    <description>
+      Its a bridge between NLog and log4net. It hands all log4net logging events over to NLog.
+      So you could use any lib which uses log4net without even using log4net yourself.
+
+      Simply call the following line and you are done:
+
+      NLogAppender.Initialize();
     </description>
     <language>en-US</language>
     <tags>logging nlog log4net appender bridge</tags>
     <dependencies>
-      <dependency id="NLog" version="[3.0.0,)" />
-      <dependency id="log4net" version="[2.0.0,)" />
+      <dependency id="NLog" version="[4.5.0,)" />
+      <dependency id="log4net" version="[2.0.10,)" />
     </dependencies>
   </metadata>
   <files>
